@@ -1,0 +1,61 @@
+# Local credentials and runtime state (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+credentials.json
+.claude.json
+.codex/
+.claude/
+.agents/
+.t3/
+*.tar.gz
+*.zip
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# env file
+.env
+
+# Local editor / OS state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+ai-reviews/
+*.patch
+code-review.csv
+
+# .ignore directory
+.ignore
